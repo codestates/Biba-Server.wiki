@@ -2,6 +2,7 @@
 - 팀
   - [Work logs](https://github.com/codestates/Biba-Server/wiki/Worklog)
   - [Team rules](https://github.com/codestates/Biba-Server/wiki/Team-Rules)
+  - [Stack](https://github.com/codestates/Biba-Server/wiki/Stack)
 - 기획
   - [Requirements](https://github.com/codestates/Biba-Server/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/Biba-Server/wiki/Wireframe)
